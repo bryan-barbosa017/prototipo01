@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Área de Estudos - Conecta Estudos</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+
+    <h1>Área de Estudos</h1>
+
+</header>
+
+<main class="dashboard">
+
+    <section style="width:100%;">
+
+        <div class="card">
+
+            <h2>Tempo de Estudo</h2>
+
+            <h1 id="cronometro">00:00:00</h1>
+
+            <p id="statusCronometro">
+            ✅ Cronômetro ativo
+            </p>
+
+            <div id="verificacao" class="card hidden">
+
+    <h2>Verificação de Atenção</h2>
+
+    <p id="textoPergunta"></p>
+
+    <input
+    type="text"
+    id="respostaPergunta"
+    placeholder="Digite sua resposta">
+
+    <button onclick="responderPergunta()">
+        Responder
+    </button>
+
+    <p id="tempoPergunta"></p>
+
+</div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Materiais Disponíveis</h2>
+
+            <div id="materiais"></div>
+
+        </div>
+
+        <div class="card">
+
+            <button onclick="voltarSala()">
+                Voltar para Sala
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+Conecta Estudos
+</footer>
+
+<script src="estudo.js"></script>
+
+</body>
+</html>

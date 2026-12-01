@@ -1,0 +1,96 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#16213e,#1a1a2e);
+    color:white;
+    min-height:100vh;
+    padding:30px;
+}
+
+.topo{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:20px;
+}
+
+.codigoSala{
+    background:#00c896;
+    padding:10px 20px;
+    border-radius:15px;
+    font-size:20px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.painel{
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-bottom:10px;
+    border:none;
+    border-radius:10px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#00c896;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#00a57d;
+}
+
+.aluno{
+    display:flex;
+    justify-content:space-between;
+    background:rgba(255,255,255,0.1);
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.conteudo{
+    background:rgba(255,255,255,0.1);
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.conteudo a{
+    color:#ffd369;
+    text-decoration:none;
+}
+
+.hidden{
+    display:none;
+}

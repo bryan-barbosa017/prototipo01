@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sala - Conecta Estudos</title>
+
+    <link rel="stylesheet" href="sala.css">
+
+</head>
+<body>
+
+<div class="topo">
+
+    <div>
+
+        <h1 id="nomeMateria"></h1>
+
+        <p id="nomeProfessor"></p>
+
+    </div>
+
+    <div class="codigoSala"></div>
+
+</div>
+
+<div class="container">
+
+    <!-- PROFESSOR -->
+
+    <div id="areaProfessor" class="painel hidden">
+
+        <h2>Adicionar Conteúdo</h2>
+
+        <input type="text" id="tituloConteudo" placeholder="Título do conteúdo">
+
+        <input type="text" id="linkConteudo" placeholder="Link do vídeo ou arquivo">
+
+        <button onclick="adicionarConteudo()">
+            Adicionar Conteúdo
+        </button>
+
+    </div>
+
+    <!-- ALUNO -->
+
+    <div id="areaAluno" class="painel hidden">
+
+        <button onclick="mostrarConteudos()">
+            Ver Conteúdos do Professor
+        </button>
+
+    </div>
+
+    <!-- CONTEUDOS -->
+
+    <div class="painel">
+
+        <h2>Conteúdos da Sala</h2>
+
+        <div id="listaConteudos"></div>
+
+    </div>
+
+    <!-- RANKING -->
+
+    <div class="painel">
+
+        <h2>Ranking de Pontos</h2>
+
+        <div id="ranking"></div>
+
+    </div>
+
+</div>
+
+<script src="sala.js"></script>
+
+</body>
+</html>

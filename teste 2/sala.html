@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sala - Conecta Estudos</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+
+    <img src="img/logo.png" height="90" width="90">
+
+    <a href="professor.html" class="top-btn">
+        Voltar
+    </a>
+
+</header>
+
+<main class="dashboard">
+
+    <aside>
+
+    <h2 id="materiaSala"></h2>
+
+    <p id="professorSala"></p>
+
+    <div class="card">
+
+        <h3>Código da Sala</h3>
+
+        <p id="codigoSala"></p>
+
+    </div>
+
+</aside>
+
+    <section>
+
+        <!-- Solicitações -->
+
+        <div id="areaProfessor" class="card hidden">
+
+            <h2>Solicitações de Entrada</h2>
+
+            <div id="listaSolicitacoes"></div>
+
+        </div>
+
+        <!-- Conteúdos -->
+
+        <div class="card">
+
+    <h2>Área de Estudos</h2>
+
+    <button onclick="abrirEstudo()">
+
+        📚 Estudar
+
+    </button>
+
+</div>
+
+        <!-- Ranking -->
+
+        <div class="card">
+
+            <h2>Ranking</h2>
+
+            <div id="ranking"></div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+Conecta Estudos
+</footer>
+
+<script src="sala.js"></script>
+
+</body>
+</html>

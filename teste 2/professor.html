@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel do Professor</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+
+    <img src="img/logo.png" height="90" width="90">
+
+    <a href="login.html" class="top-btn">
+        Sair
+    </a>
+
+</header>
+
+<main class="dashboard">
+
+    <aside>
+
+        <h2 id="nomeProfessor"></h2>
+
+        <button onclick="mostrarCriarSala()">
+            Criar Sala
+        </button>
+
+        <button onclick="mostrarEntrarSala()">
+            Entrar em Sala
+        </button>
+
+    </aside>
+
+    <section>
+
+        <div id="criarSala" class="card hidden">
+
+            <h2>Criar Sala</h2>
+
+            <input type="text" id="nomeSala"
+            placeholder="Nome da Sala">
+
+            <select id="materia">
+
+                <option>Matemática</option>
+                <option>Português</option>
+                <option>História</option>
+                <option>Geografia</option>
+                <option>Ciências</option>
+
+            </select>
+
+            <input type="number"
+            id="maxAlunos"
+            placeholder="Máximo de Alunos">
+
+            <button onclick="criarSala()">
+                Criar
+            </button>
+
+        </div>
+
+        <div id="entrarSala" class="card hidden">
+
+            <h2>Entrar em Sala</h2>
+
+            <input type="text"
+            id="codigoSalaProfessor"
+            placeholder="Código da Sala">
+
+            <button onclick="entrarSalaProfessor()">
+                Entrar
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Minhas Salas</h2>
+
+            <div id="listaSalas"></div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+Conecta Estudos
+</footer>
+
+<script src="professor.js"></script>
+
+</body>
+</html>

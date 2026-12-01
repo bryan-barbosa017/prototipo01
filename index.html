@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Conecta Estudos</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <!-- CADASTRO -->
+
+    <div id="cadastro">
+
+        <h1>Cadastro</h1>
+
+        <input type="text" id="cadNome" placeholder="Seu nome">
+        
+        <input type="email" id="cadEmail" placeholder="Email educacional">
+
+        <input type="password" id="cadSenha" placeholder="Senha">
+
+        <select id="tipoConta">
+
+            <option value="">Selecione o tipo</option>
+            <option value="educador">Educador</option>
+            <option value="aluno">Aluno</option>
+
+        </select>
+
+        <button onclick="cadastrar()">
+            Cadastrar
+        </button>
+
+        <div class="link" onclick="mostrarLogin()">
+            Já possui conta? Entrar
+        </div>
+
+    </div>
+
+    <!-- LOGIN -->
+
+    <div id="login" class="hidden">
+
+        <h1>Login</h1>
+
+        <input type="text" id="loginNome" placeholder="Seu nome">
+        
+        <input type="email" id="loginEmail" placeholder="Email educacional">
+
+        <input type="password" id="loginSenha" placeholder="Senha">
+
+        <button onclick="login()">
+            Entrar
+        </button>
+
+        <div class="link" onclick="mostrarCadastro()">
+            Não possui conta? Cadastrar
+        </div>
+
+    </div>
+
+    <!-- HOME -->
+
+    <div id="home" class="hidden">
+
+        <h1>Conecta Estudos</h1>
+
+        <!-- EDUCADOR -->
+
+        <div id="educadorArea" class="hidden">
+
+            <button onclick="mostrarCriarSala()">
+                Criar Sala
+            </button>
+
+            <button onclick="alert('Função futura')">
+                Entrar em Sala
+            </button>
+
+            <div id="criarSalaArea" class="hidden card">
+
+                <input type="text" id="nomeSala" placeholder="Nome da Sala">
+
+                <select id="materia">
+
+                    <option>Matemática</option>
+                    <option>Português</option>
+                    <option>História</option>
+                    <option>Geografia</option>
+                    <option>Ciências</option>
+
+                </select>
+
+                <input type="number" id="maxPessoas" placeholder="Máximo de alunos">
+
+                <button onclick="criarSala()">
+                    Criar Sala
+                </button>
+
+                <div id="codigoSala" class="codigo"></div>
+
+            </div>
+
+        </div>
+
+        <!-- ALUNO -->
+
+        <div id="alunoArea" class="hidden">
+
+            <div class="card">
+
+                <input type="text" id="codigoEntrar" placeholder="Código da sala">
+
+                <button onclick="entrarSala()">
+                    Entrar na Sala
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

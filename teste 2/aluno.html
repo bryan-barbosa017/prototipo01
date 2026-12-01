@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel do Aluno</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+
+    <img src="img/logo.png" height="90" width="90">
+
+    <a href="login.html" class="top-btn">
+        Sair
+    </a>
+
+</header>
+
+<main class="dashboard">
+
+    <aside>
+
+        <h2 id="nomeAluno"></h2>
+
+    </aside>
+
+    <section>
+
+        <div class="card">
+
+            <h2>Entrar em Sala</h2>
+
+            <input
+            type="text"
+            id="codigoSalaAluno"
+            placeholder="Código da Sala">
+
+            <button onclick="entrarSalaAluno()">
+                Entrar
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Minhas Salas</h2>
+
+            <div id="listaSalasAluno"></div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+Conecta Estudos
+</footer>
+
+<script src="aluno.js"></script>
+
+</body>
+</html>
